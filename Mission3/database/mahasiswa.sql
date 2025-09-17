@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Sep 17, 2025 at 09:33 AM
+-- Generation Time: Sep 17, 2025 at 10:57 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -41,8 +41,8 @@ CREATE TABLE `courses` (
 --
 
 INSERT INTO `courses` (`course_id`, `course_name`, `credits`, `description`, `created_at`, `updated_at`) VALUES
-(5, 'ddp', 10, 'jkl', '2025-09-17 04:07:47', '2025-09-17 04:18:09'),
-(6, 'ddp', 10, 'dsara', '2025-09-17 04:10:16', '2025-09-17 04:10:16');
+(5, 'ddp', 10, 'Dasar pemrograman', '2025-09-17 04:07:47', '2025-09-17 04:18:09'),
+(6, 'Basis data', 4, 'Pemahaman awal dalam mengolah data', '2025-09-17 04:10:16', '2025-09-17 04:10:16');
 
 -- --------------------------------------------------------
 
@@ -112,7 +112,7 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`user_id`, `username`, `password`, `role`, `full_name`, `created_at`, `updated_at`) VALUES
-(14, '24151', '$2y$10$wy3YzDf2PTymGo9wk3.nZeZcINzlj24/yO0FMrNJq86IlPul5IvLe', 'admin', 'gema adzan', '2025-09-17 03:10:06', '2025-09-17 03:10:06'),
+(14, '241511000', '$2y$10$wy3YzDf2PTymGo9wk3.nZeZcINzlj24/yO0FMrNJq86IlPul5IvLe', 'admin', 'gema adzan', '2025-09-17 03:10:06', '2025-09-17 03:10:06'),
 (17, '241511067', '$2y$10$ZiTWMH5Y5Jko9CK90NrjO.vuD6l3PSonVZqpZu.3HvgR9d.aNWRvi', 'student', 'alexandrio', '2025-09-17 03:34:33', '2025-09-17 03:34:33'),
 (18, '241511068', '$2y$10$2HOKYcWzW2IrCxTPHZ4TLOYYsWGj4Zqc2WxtWCcL4tBf8gu6mbNTu', 'student', 'raihan', '2025-09-17 03:35:09', '2025-09-17 03:35:09'),
 (19, '241511069', '$2y$10$RsDf50LxHmrXRGBNldk0ouN5/iBHBi6tWtevrtDc3r0AWfnzzqZya', 'student', 'fairuz', '2025-09-17 03:37:18', '2025-09-17 03:37:18');

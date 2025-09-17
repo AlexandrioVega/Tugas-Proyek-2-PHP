@@ -23,10 +23,10 @@
     <input type="text" name="umur" value="<?= isset($mhs) ? $mhs['umur'] : old('umur') ?>"><br><br>
 
     <?php if(!isset($mhs)): ?>
-        <label>Angkatan (Entry Year):</label><br>
+        <label>Angkatan (Entry Year):</label>
         <input type="text" name="entry_year" value="<?= old('entry_year') ?>"><br><br>
         
-        <label>Password:</label><br>
+        <label>Password:</label>
         <input type="password" name="password" required><br><br>
     <?php else: ?>
         <p><b>Angkatan:</b> <?= $mhs['entry_year'] ?></p>

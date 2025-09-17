@@ -17,7 +17,7 @@
 <body>
 <div class="container">
     <div class="header">
-        <h2>WEBSITE SMA XYZ</h2>
+        <h2>AKADEMIK</h2>
     </div>
 
     <div class="menu">
