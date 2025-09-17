@@ -1,0 +1,1 @@
+Database yang digunakan terdapat pada folder database. Hal ini dikarenakan Alex sedikit memodifikasi database yang digunakan. 
